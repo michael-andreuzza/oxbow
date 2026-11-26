@@ -7,10 +7,9 @@
 @custom-variant dark (&:where(.dark, .dark *, [data-theme=dark], [data-theme=dark] *));
 @theme {
   /* Typography */
-  --font-display: "InterDisplay", sans-serif;
-  --font-sans: "Inter", sans-serif;
+  --font-display: "Helvetica Neue", "Switzer", "Switzer Fallback", sans-serif;
+  --font-sans: "Helvetica Neue", "Switzer", "Switzer Fallback", sans-serif;
   --font-mono: "Geist Mono", monospace;
-  --font-serif: "LTRemark", serif;
 
   /* Radius */
   --radius-sm: calc(var(--radius) - 4px);
@@ -119,15 +118,9 @@
   );
 }
 
-@supports (font-variation-settings: normal) {
-  :root {
-    font-family: InterVariable, sans-serif;
-  }
- }
-  
 :root {
   --radius: 0.625rem;
-  font-family: Inter, sans-serif;
+  font-family: var(--font-sans);
   font-feature-settings:
     "liga" 1,
     "calt" 1; /* fix for Chrome */

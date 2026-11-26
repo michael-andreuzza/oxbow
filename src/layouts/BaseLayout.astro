@@ -49,5 +49,29 @@ const {
       <slot />
     </main>
     <Footer />
+    {/* Lexington Themes ad: baked into the core layout on every page. */}
+    <a
+      href="https://lexingtonthemes.com"
+      target="_blank"
+      rel="noopener"
+      aria-label="Lexington Themes, premium themes for Astro, Sanity and EmDash CMS, Remotion, now with MCP"
+      class="fixed bottom-4 left-1/2 z-40 hidden -translate-x-1/2 items-center gap-3 rounded-lg border border-border bg-background px-4 py-2.5 shadow-lg transition hover:border-foreground md:flex"
+    >
+      <img
+        src="https://lexingtonthemes.com/images/favicons/apple-touch-icon.png"
+        alt=""
+        width="28"
+        height="28"
+        loading="lazy"
+        class="size-7 shrink-0 rounded-md object-cover"
+      />
+      <span class="flex min-w-0 flex-col">
+        <span class="text-sm font-medium text-foreground">Lexington Themes</span>
+        <span class="text-xs text-muted-foreground"
+          >Premium themes for Astro, Sanity and EmDash CMS, Remotion. Now with
+          MCP</span
+        >
+      </span>
+    </a>
   </body>
 </html>
